@@ -1,0 +1,17 @@
+# Training & evaluation configuration
+seed: 42
+root_dir: "data/cropped_dataset"
+output_dir: "outputs/dental_pct_run"
+
+model_type: "pct"      # "pointnet", "point_transformer", or "pct"
+n_samples: 1024
+batch_size: 32
+num_epochs: 50
+lr: 0.001
+weight_decay: 0.0001
+num_workers: 2
+
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15

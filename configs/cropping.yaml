@@ -1,0 +1,11 @@
+# Preprocessing configuration (3D dental mesh -> cropped point clouds)
+input_dir: "data/raw"
+output_dir: "data/cropped_dataset"
+
+crop_radius: 3.0       # mm
+min_teeth: 1           # reject pure-gencive crops
+max_teeth: 2           # max distinct teeth per crop
+gencive_threshold: 0.05
+n_samples: 1024        # points per crop after FPS
+seed: 42
+n_workers: 4
